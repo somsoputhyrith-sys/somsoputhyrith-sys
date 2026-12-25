@@ -1,16 +1,18 @@
 ## Hello there 👋
-
-<!--
-**somsoputhyrith-sys/somsoputhyrith-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# My Digital Literacy & AI Portfolio
+## About me 
+My name is Som Soputhyrith, study at CADT as a ICT student.
+## What I learned
+- Information Literacy Essentials
+- How to Research, Citation & Digital Ethics
+- How AI Works: Understanding LLMs
+- How to Prompt Engineering
+- AI Ethics & Governance
+## Tools I used
+- ChatGPT : Research
+- Gemini : Research
+- Zotero : Cited
+- NotebookLM : Note
+- Canva : Design
+## Contact
+(dosen't have)
