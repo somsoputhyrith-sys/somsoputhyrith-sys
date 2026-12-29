@@ -1,7 +1,7 @@
 ## Hello there 👋
 # My Digital Literacy & AI Portfolio
 ## About me 
-My name is Som Soputhyrith, study at CADT as a ICT student.
+My name is Som Soputhyrith, study at CADT as a ICT student. Major : TNE
 ## What I learned
 - Information Literacy Essentials
 - How to Research, Citation & Digital Ethics
